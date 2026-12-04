@@ -9,8 +9,14 @@ version: https://codecheck.org.uk/spec/config/2.0/
 # Output files that are reproduced in the check, relative to this file;
 # the reproduced copies go into .codecheck/outputs/ with the same paths
 manifest:
-  - file: example_output.txt
-    comment: TODO describe the file, e.g. 'Figure 1 in the paper'
+  - file: outputs/papers/papers_overview.csv
+    comment: "CSV file with summary of downloaded papers; starting point for manually annotated version in data/papers_annotated.csv"
+  - file: outputs/tables/tab_available.tex
+    comment: 'LaTeX source for "Table 1: Source code availability among the 78 annotated projects"'
+  - file: outputs/tables/tab_langs.tex
+    comment: 'LaTex source for "Table 2: Programming languages used in the 33 projects with available code"'
+  - file: outputs/tables/tab_schemes.tex
+    comment: 'LaTex source for "Table 3: Highest-fidelity dependency management schemes used in the 33 projects with available code"'
 
 paper:
   title: "“Works on My Machine”: A Case Study of Replicability Challenges in Computational Humanities Research"
@@ -31,6 +37,6 @@ certificate: 2026-NNN
 report: https://doi.org/10.5281/zenodo.TODO
 summary: TODO add summary
 # a URL or a list of URLs of the checked code and data
-repository: https://github.com/example/repo
+repository: https://github.com/codecheckers/chr2025-works-on-my-machine
 # when the check was completed (ISO 8601, in quotes), e.g. "2026-10-03T14:30:00"
 check_time: "YYYY-MM-DDTHH:MM:SS"
