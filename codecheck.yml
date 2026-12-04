@@ -35,8 +35,11 @@ codechecker:
 certificate: 2026-NNN
 # DOI of the certificate, e.g. reserved on Zenodo before publishing
 report: https://doi.org/10.5281/zenodo.TODO
-summary: TODO add summary
+summary: >
+  The author documented the workflow clearly and gave multiple options for installing dependencies and running the code.
+  Two of the three worked successfully: notebooks run, data was downloaded, and tables were generated.
+  Numbers match for all but one row of Table 1.
 # a URL or a list of URLs of the checked code and data
 repository: https://github.com/codecheckers/chr2025-works-on-my-machine
 # when the check was completed (ISO 8601, in quotes), e.g. "2026-10-03T14:30:00"
-check_time: "YYYY-MM-DDTHH:MM:SS"
+check_time: "2026-12-04T16:36:41"
