@@ -32,7 +32,7 @@ codechecker:
     ORCID: 0000-0002-8762-8057
 
 # certificate ID from the issue in https://github.com/codecheckers/register/issues
-certificate: 2026-NNN
+certificate: 2026-034
 # DOI of the certificate, e.g. reserved on Zenodo before publishing
 report: https://doi.org/10.5281/zenodo.TODO
 summary: >
